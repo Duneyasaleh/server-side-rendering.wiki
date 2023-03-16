@@ -25,7 +25,7 @@ app.get('/stekje', function (request, response) {
 })
 ```
 
-daarna was ik bezig gewest met het opzetten van de php-structuur naar de HTML-structuur (ejs + nodejs erbij). 
+daarna was ik bezig gewest met het omzetten van de php-structuur naar de HTML-structuur (ejs + nodejs erbij). 
 
 ```
 <section class="plant-box" >
