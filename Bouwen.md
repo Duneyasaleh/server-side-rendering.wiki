@@ -1,6 +1,6 @@
 Ik ben begonnen met het definiëren van de routes voor de overzichtspagina (index), Stekjes page en stekje page. Dit wordt weergegeven in het volgende codefragment:
 
-`
+```
 app.get('/', (request, response) => {
    fetchJson(url).then((data) => {
      response.render('index', data)
@@ -25,4 +25,4 @@ app.get('/stekje', function (request, response) {
 })
 
 
-`
+```
