@@ -35,7 +35,7 @@ De bouw van een werkend prototype in
 De website is bedoeld voor buurtbewoners in Amsterdam-Oost. De buurtcampus wil graag een
 laagdrempelige plek die speciaal in ingericht om te ontmoeten, te leren, te maken en kennis te
 delen.
-RELATIE MET ANDERE PROJECTEN
+### RELATIE MET ANDERE PROJECTEN
 De Buurtcampus werkt met OBA. DIt is een bibliotheek die het versterken van de lokale
 gemeenschap centraal stelt door het organiseren van uitwisseling van kennis en informa􀆟e
 mogelijk te maken.
