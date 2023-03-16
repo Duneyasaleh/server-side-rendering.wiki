@@ -1,10 +1,10 @@
 [Debriefing-PLANTSWAP.pdf](https://github.com/Duneyasaleh/server-side-rendering/files/10995813/Debriefing-PLANTSWAP.pdf)
 
 #### Mariska Gunsi
-Buurtcampus
-m.j.gunsing@hva.nl
-Albardakade 3
-1067 DD Amsterdam
+#### Buurtcampus
+#### m.j.gunsing@hva.nl
+#### Albardakade 3
+#### 1067 DD Amsterdam
 
 ### OPDRACHTOMSCHRIJVING
 De Buurtcampus wil een online pla􀆞orm voor buurtbewoners en studenten in Am-sterdam-
