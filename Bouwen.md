@@ -1,6 +1,6 @@
 Ik ben begonnen met het definiëren van de routes voor de overzichtspagina (index), Stekjes page en stekje page. Dit wordt weergegeven in het volgende codefragment:
 
-```ejs
+```js
 app.get('/', (request, response) => {
    fetchJson(url).then((data) => {
      response.render('index', data)
@@ -27,7 +27,7 @@ app.get('/stekje', function (request, response) {
 
 daarna was ik bezig gewest met het omzetten van de php-structuur naar de HTML-structuur (ejs + nodejs erbij). 
 
-```
+```ejs
 <section class="plant-box" >
     <% stekjes.forEach(stekje => { %>
     <article class="plant-box_card" >
