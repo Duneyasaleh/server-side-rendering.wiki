@@ -23,7 +23,7 @@ app.get('/stekje', function (request, response) {
      })
   
 })
-```
+```ejs
 
 daarna was ik bezig gewest met het omzetten van de php-structuur naar de HTML-structuur (ejs + nodejs erbij). 
 
